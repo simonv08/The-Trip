@@ -17,11 +17,11 @@ MonoBehaviour:
   Name: graph_0
   IsRoot: 1
   FlagedForDelete: 0
-  GUID: 70082b24-893f-48bf-a94c-9022d070d24f
+  GUID: ea07d0d6-9843-49a2-b303-b1d0cf5eb8cc
   Index: 0
   Input:
-  - rid: 8592682732096323786
-  - rid: 8592682732096323787
+  - rid: 8592682960906092619
+  - rid: 8592682960906092620
   Output:
   - Index: 0
     VirtualOutputIndex: 6
@@ -127,7 +127,7 @@ MonoBehaviour:
   IsRuntimeOnly: 0
   GenerateAllOutputs: 0
   GenerateAllMipmaps: 1
-  OutputMaterial: {fileID: 2100000, guid: 08750d9e4339dde489191e51ce8615b1, type: 2}
+  OutputMaterial: {fileID: 2100000, guid: 0096fc026dedbd1459f799356187f514, type: 2}
   DefaultPreset: " <sbspreset pkgurl=\"pkg://Substance_graph\" label=\"\" >\n  <presetinput
     identifier=\"$outputsize\" uid=\"3795302352\" type=\"8\" value=\"10,10\" />\n
     </sbspreset>\n"
@@ -138,7 +138,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 8592682732096323786
+    - rid: 8592682960906092619
       type: {class: SubstanceInputInt2, ns: Adobe.Substance.Input, asm: Adobe.Substance}
       data:
         Index: 0
@@ -157,7 +157,7 @@ MonoBehaviour:
           SliderClamp: 0
           EnumValueCount: 0
           EnumValues: []
-    - rid: 8592682732096323787
+    - rid: 8592682960906092620
       type: {class: SubstanceInputInt, ns: Adobe.Substance.Input, asm: Adobe.Substance}
       data:
         Index: 1
