@@ -653,6 +653,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ba606bc69f3af514f9208031782d5fde, type: 3}
+--- !u!1001 &1218601542997466741
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.381
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.6199005
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.2518253
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 352607592353968720, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1130234251303545066, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
+      propertyPath: m_Name
+      value: puzzel 3 periodiek systeem_Prefab
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2e13872e14c70954db34804ee5d2f914, type: 3}
 --- !u!1001 &1497308927301335279
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1708,3 +1765,4 @@ SceneRoots:
   - {fileID: 3860459250139002775}
   - {fileID: 1859755839694597806}
   - {fileID: 6766193722721758905}
+  - {fileID: 1218601542997466741}
