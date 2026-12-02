@@ -65,7 +65,11 @@ PrefabInstance:
       value: Brewing_Table
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -396696818694451232, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+    - {fileID: -4316499622725693247, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+    - {fileID: 2568464489398964979, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+    - {fileID: -6328952015326988591, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
