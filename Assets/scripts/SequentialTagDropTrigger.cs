@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SequentialTagDropTrigger : MonoBehaviour
 {
@@ -42,6 +43,7 @@ public class SequentialTagDropTrigger : MonoBehaviour
             if (currentIndex >= tagSequence.Count)
             {
                 Debug.Log("Gelukt! Alle objecten zijn in de juiste volgorde");
+                SceneManager.LoadScene("winscene");
                 currentIndex = 0; // Reset voor een volgende poging
             }
         }
