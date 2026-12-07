@@ -61,12 +61,20 @@ PrefabInstance:
       value: 89.993
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 29a2a8808d5c0074589b576d9b36dd2e, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 29a2a8808d5c0074589b576d9b36dd2e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: d4515c29d4162944b887b7ba5832abfd, type: 2}
     - target: {fileID: 919132149155446097, guid: 29a2a8808d5c0074589b576d9b36dd2e, type: 3}
       propertyPath: m_Name
       value: scan
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 29a2a8808d5c0074589b576d9b36dd2e, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

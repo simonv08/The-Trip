@@ -76,6 +76,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gasburner
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8029106800918022278, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

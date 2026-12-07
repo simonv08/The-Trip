@@ -48,6 +48,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -5173517063768302627, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -5106154936495856580, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 364989372844890091, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 364989372844890091, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -56,10 +68,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: puzzel1_doos_Prefab
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2686419067035346952, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2686419067035346952, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 6b38b0b32f16889438a5e92eb6e07b59, type: 2}
+    - target: {fileID: 4374079705397539847, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6530478144035988919, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6530478144035988919, guid: 70865d5fdd3d0104fb616ab45a86f948, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
