@@ -60,10 +60,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4531413025711491090, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 42bcbbf2aaa22f44baf5fda6fd800849, type: 2}
+    - target: {fileID: -3780461940318874033, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 42bcbbf2aaa22f44baf5fda6fd800849, type: 2}
+    - target: {fileID: -2179826726355180883, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 42bcbbf2aaa22f44baf5fda6fd800849, type: 2}
+    - target: {fileID: 749529962338850012, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 42bcbbf2aaa22f44baf5fda6fd800849, type: 2}
     - target: {fileID: 919132149155446097, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
       propertyPath: m_Name
       value: Brewing_Table
       objectReference: {fileID: 0}
+    - target: {fileID: 1569757919918249675, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 42bcbbf2aaa22f44baf5fda6fd800849, type: 2}
+    - target: {fileID: 5800785989523713818, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 42bcbbf2aaa22f44baf5fda6fd800849, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: -396696818694451232, guid: 7b258cf9784941041a36a11a65aafd8a, type: 3}
@@ -106,8 +130,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 12.648407, y: 6.3574677, z: 19.309406}
-  m_Center: {x: -0.10257831, y: 2.6787367, z: 0.09662639}
+  m_Size: {x: 26.557371, y: 6.3574677, z: 19.03739}
+  m_Center: {x: 0.06604347, y: 2.6787367, z: -11.661832}
 --- !u!64 &5595135947763000998
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -149,5 +173,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 4.304024, y: 17.86304, z: 19.20399}
-  m_Center: {x: 0.19809155, y: 8.431528, z: 0.10892786}
+  m_Size: {x: 4.304024, y: 17.86304, z: 19.062305}
+  m_Center: {x: 0.19809155, y: 8.431528, z: -11.660663}
