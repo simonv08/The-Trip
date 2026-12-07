@@ -10,6 +10,9 @@ TagManager:
   - Element 2
   - Element 3
   - VerkeerdElement
+  - SP1
+  - SP2
+  - SP3
   layers:
   - Default
   - TransparentFX
