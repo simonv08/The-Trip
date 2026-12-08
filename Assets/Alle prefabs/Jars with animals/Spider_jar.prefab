@@ -69,13 +69,29 @@ PrefabInstance:
       value: Spider_jar
       objectReference: {fileID: 0}
     - target: {fileID: 1628077459616982207, guid: 6acf92a3d5166a34ebcd398a85fdfe19, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1628077459616982207, guid: 6acf92a3d5166a34ebcd398a85fdfe19, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 2ae92ee6af19a344c8648a96d33895e0, type: 2}
+    - target: {fileID: 4521804226186254011, guid: 6acf92a3d5166a34ebcd398a85fdfe19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7721480268171558068, guid: 6acf92a3d5166a34ebcd398a85fdfe19, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7721480268171558068, guid: 6acf92a3d5166a34ebcd398a85fdfe19, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 466b16ba9e79e2c45bf4b4a74f20c242, type: 2}
+    - target: {fileID: 9011962448987796064, guid: 6acf92a3d5166a34ebcd398a85fdfe19, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

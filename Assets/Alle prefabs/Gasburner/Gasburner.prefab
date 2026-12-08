@@ -65,19 +65,43 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8179738580500653393, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8179738580500653393, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0ac197dbfa61c1345951a605013d61a8, type: 2}
     - target: {fileID: -7062313874366494050, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7062313874366494050, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a7a6229c7864eae4c9c7db2bcdac431b, type: 2}
+    - target: {fileID: -609789569868470505, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
       propertyPath: m_Name
       value: Gasburner
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5162820104835090806, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5519561381926312043, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8029106800918022278, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
+      propertyPath: m_StaticShadowCaster
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8029106800918022278, guid: 9cdc63ae5520bd8489d846cafef4dbae, type: 3}
