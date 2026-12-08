@@ -72,6 +72,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Glass_full_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 59e6cd31ed64a2a459733436a0eebefb, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6979220930480056898, guid: 59e6cd31ed64a2a459733436a0eebefb, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
