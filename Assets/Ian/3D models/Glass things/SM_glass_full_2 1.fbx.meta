@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 06958090f6b825643ab94550c234ebc6
+guid: 280468e7fc73f8344b8c65c9e344247a
 ModelImporter:
   serializedVersion: 24000
   internalIDToNameTable: []
@@ -47,7 +47,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 1
+    generateSecondaryUV: 0
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1
