@@ -7,6 +7,7 @@ public class PuzzleManager : MonoBehaviour
     public UnityEvent onPuzzleSolved;
     private bool solved = false;
     public Animator puzzleAnimator;
+    public Animator puzzleAnimator2;
 
     public void CheckPuzzle()
     {
@@ -29,6 +30,7 @@ public class PuzzleManager : MonoBehaviour
         if (puzzleAnimator != null)
         {
             puzzleAnimator.SetTrigger("Open");
+            puzzleAnimator2.SetTrigger("OpenDeurtje");
         }
     }
 }
