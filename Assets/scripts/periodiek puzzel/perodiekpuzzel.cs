@@ -55,7 +55,7 @@ public class perodiekpuzzel : MonoBehaviour
         HandleDroppedObject(other.gameObject);
     }
 
-    private void HandleDroppedObject(GameObject droppedObject)
+    private void HandleDroppedObject(GameObject droppedObject)   
     {
         if (destroyObject)
         {

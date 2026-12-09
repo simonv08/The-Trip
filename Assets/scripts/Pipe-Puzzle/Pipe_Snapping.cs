@@ -4,12 +4,14 @@ public class Pipe_Snapping : MonoBehaviour
 {
     [SerializeField] private Transform snapTarget;
     [SerializeField] private float snapDistance = 0.15f;
-    [SerializeField, Range(0f, 45f)] private float snapAngle = 15f;
     [SerializeField] private Transform[] connectionPoints;
     [SerializeField] private string socketTag = "PipeSocket";
 
     private Rigidbody body;
     private Manager_Pipe_Puzzle puzzleManager;
+    private Vector3 snappedPosition;
+    private float lockedZRotation;
+    private Quaternion lastPuzzleCheckRotation;
 
     public bool IsSnapped { get; private set; }
     public Transform[] ConnectionPoints => connectionPoints ?? System.Array.Empty<Transform>();
@@ -18,6 +20,35 @@ public class Pipe_Snapping : MonoBehaviour
     {
         body = GetComponent<Rigidbody>();
         puzzleManager = GetComponentInParent<Manager_Pipe_Puzzle>();
+    }
+
+    private void LateUpdate()
+    {
+        if (!IsSnapped)
+        {
+            return;
+        }
+
+        Vector3 eulerAngles = transform.eulerAngles;
+        eulerAngles.z = lockedZRotation;
+        Quaternion constrainedRotation = Quaternion.Euler(eulerAngles);
+        bool rotationChanged = Quaternion.Angle(lastPuzzleCheckRotation, constrainedRotation) > 0.01f;
+
+        if (body != null)
+        {
+            body.position = snappedPosition;
+            body.rotation = constrainedRotation;
+        }
+        else
+        {
+            transform.SetPositionAndRotation(snappedPosition, constrainedRotation);
+        }
+
+        if (rotationChanged)
+        {
+            lastPuzzleCheckRotation = constrainedRotation;
+            puzzleManager?.NotifyPieceRotated(this);
+        }
     }
 
     private void OnTriggerStay(Collider other)
@@ -33,8 +64,7 @@ public class Pipe_Snapping : MonoBehaviour
             return;
         }
 
-        if (Vector3.Distance(transform.position, snapTarget.position) > snapDistance ||
-            Quaternion.Angle(transform.rotation, snapTarget.rotation) > snapAngle)
+        if (Vector3.Distance(transform.position, snapTarget.position) > snapDistance)
         {
             return;
         }
@@ -49,7 +79,12 @@ public class Pipe_Snapping : MonoBehaviour
             return;
         }
 
-        transform.SetPositionAndRotation(snapTarget.position, snapTarget.rotation);
+        Vector3 eulerAngles = transform.eulerAngles;
+        lockedZRotation = snapTarget.eulerAngles.z;
+        eulerAngles.z = lockedZRotation;
+        transform.SetPositionAndRotation(snapTarget.position, Quaternion.Euler(eulerAngles));
+        snappedPosition = transform.position;
+        lastPuzzleCheckRotation = transform.rotation;
         IsSnapped = true;
 
         if (body != null)

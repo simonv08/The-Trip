@@ -43,6 +43,11 @@ public class Manager_Pipe_Puzzle : MonoBehaviour
         CheckSolution();
     }
 
+    public void NotifyPieceRotated(Pipe_Snapping piece)
+    {
+        CheckSolution();
+    }
+
     public bool CheckSolution()
     {
         if (isPuzzleCompleted || pieces == null || pieces.Length == 0 ||

@@ -9,6 +9,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -48,13 +60,37 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5664187403303320419, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -5664187403303320419, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 466b16ba9e79e2c45bf4b4a74f20c242, type: 2}
+    - target: {fileID: -5317970854945459784, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -4883686692862290309, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
       propertyPath: m_Name
       value: Frog_jar
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6686062597177835094, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6686062597177835094, guid: 50ac1ee7557b6174999a9a3a5a859fd9, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
