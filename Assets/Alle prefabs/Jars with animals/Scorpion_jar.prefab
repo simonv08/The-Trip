@@ -68,14 +68,30 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 39b046436d5c1154f8c6443e902f0826, type: 2}
+    - target: {fileID: -7166055256282237035, guid: 8892ee8174625074780f303acb81597a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: -4090570237044898704, guid: 8892ee8174625074780f303acb81597a, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 8892ee8174625074780f303acb81597a, type: 3}
       propertyPath: m_Name
       value: Scorpion_jar
       objectReference: {fileID: 0}
     - target: {fileID: 6524774910747273860, guid: 8892ee8174625074780f303acb81597a, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6524774910747273860, guid: 8892ee8174625074780f303acb81597a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 3eb476d555b403d43a14d4a34020ca21, type: 2}
+    - target: {fileID: 9181932641228584958, guid: 8892ee8174625074780f303acb81597a, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9181932641228584958, guid: 8892ee8174625074780f303acb81597a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
