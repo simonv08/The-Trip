@@ -28,9 +28,9 @@ public class Stream : MonoBehaviour
         yield return null;
     }
 
-    private Vector3 FindEndPoint()
-    {
+    //private Vector3 FindEndPoint()
+    //{
 
-    }
+    //}
 
 }
