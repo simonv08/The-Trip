@@ -1,17 +1,10 @@
-// Unity built-in shader source. Copyright (c) 2016 Unity Technologies. MIT license (see license.txt)
-
-Shader "Sprites/PanningDiffuse"
+Shader "Sprites/PanningURP"
 {
     Properties
     {
-        _MainTex ("Sprite Texture", 2D) = "white" {}
+        [MainTexture] _MainTex ("Sprite Texture", 2D) = "white" {}
         _Color ("Tint", Color) = (1,1,1,1)
-		_Speed("Speed", float) = 0.0
-        [MaterialToggle] PixelSnap ("Pixel snap", Float) = 0
-        [HideInInspector] _RendererColor ("RendererColor", Color) = (1,1,1,1)
-        [HideInInspector] _Flip ("Flip", Vector) = (1,1,1,1)
-        [PerRendererData] _AlphaTex ("External Alpha", 2D) = "white" {}
-        [PerRendererData] _EnableExternalAlpha ("Enable External Alpha", Float) = 0
+        _Speed ("Speed", Float) = 0.0
     }
 
     SubShader
@@ -19,52 +12,66 @@ Shader "Sprites/PanningDiffuse"
         Tags
         {
             "Queue"="Transparent"
-            "IgnoreProjector"="True"
             "RenderType"="Transparent"
+            "RenderPipeline"="UniversalPipeline"
             "PreviewType"="Plane"
             "CanUseSpriteAtlas"="True"
         }
 
         Cull Off
-        Lighting Off
         ZWrite Off
         Blend One OneMinusSrcAlpha
 
-        CGPROGRAM
-        #pragma surface surf Lambert vertex:vert nofog nolightmap nodynlightmap keepalpha noinstancing
-        #pragma multi_compile_local _ PIXELSNAP_ON
-        #pragma multi_compile _ ETC1_EXTERNAL_ALPHA
-        #include "UnitySprites.cginc"
-
-        struct Input
+        Pass
         {
-            float2 uv_MainTex;
-            fixed4 color;
-        };
+            Tags { "LightMode"="Universal2D" }
 
-		float _Speed;
+            HLSLPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 
-        void vert (inout appdata_full v, out Input o)
-        {
-            v.vertex = UnityFlipSprite(v.vertex, _Flip);
+            TEXTURE2D(_MainTex);
+            SAMPLER(sampler_MainTex);
 
-            #if defined(PIXELSNAP_ON)
-            v.vertex = UnityPixelSnap (v.vertex);
-            #endif
+            CBUFFER_START(UnityPerMaterial)
+                float4 _MainTex_ST;
+                half4 _Color;
+                float _Speed;
+            CBUFFER_END
 
-            UNITY_INITIALIZE_OUTPUT(Input, o);
-            o.color = v.color * _Color * _RendererColor;
+            struct Attributes
+            {
+                float4 positionOS : POSITION;
+                float2 uv : TEXCOORD0;
+                half4 color : COLOR;
+            };
+
+            struct Varyings
+            {
+                float4 positionCS : SV_POSITION;
+                float2 uv : TEXCOORD0;
+                half4 color : COLOR;
+            };
+
+            Varyings vert(Attributes IN)
+            {
+                Varyings OUT;
+                OUT.positionCS = TransformObjectToHClip(IN.positionOS.xyz);
+                OUT.uv = TRANSFORM_TEX(IN.uv, _MainTex);
+                OUT.color = IN.color * _Color;
+                return OUT;
+            }
+
+            half4 frag(Varyings IN) : SV_Target
+            {
+                float2 uv = IN.uv;
+                uv.x -= _Time.y * _Speed;
+                half4 c = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, uv) * IN.color;
+                c.rgb *= c.a;
+                return c;
+            }
+            ENDHLSL
         }
-
-        void surf (Input IN, inout SurfaceOutput o)
-        {
-			IN.uv_MainTex.x -= _Time.y * _Speed;
-            fixed4 c = SampleSpriteTexture (IN.uv_MainTex) * IN.color;
-            o.Albedo = c.rgb * c.a;
-            o.Alpha = c.a;
-        }
-        ENDCG
     }
-
-Fallback "Transparent/VertexLit"
 }
